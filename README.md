@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0D1117,45:161B22,100:0D1117&text=BULASMAM&fontColor=F0F6FC&fontSize=54&fontAlignY=38&animation=fadeIn&desc=POSE%20%2F%2F%20SOFTWARE%20%E2%80%A2%20BACKEND%20%E2%80%A2%20SYSTEMS&descAlignY=58&descSize=16&descColor=8B949E" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0D1117,45:161B22,100:0D1117&text=BULASMAM&fontColor=F0F6FC&fontSize=54&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20%E2%80%A2%20BACKEND%20%E2%80%A2%20SYSTEMS&descAlignY=58&descSize=16&descColor=8B949E" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&repeat=true&width=780&height=45&lines=C%2B%2B+%E2%80%A2+C%23+%E2%80%A2+Go+%E2%80%A2+TypeScript+%E2%80%A2+PHP;Backend+Systems+%E2%80%A2+Full-Stack+Applications;Performance+%E2%80%A2+Architecture+%E2%80%A2+Optimization;Building+systems+behind+the+screen." />
 
