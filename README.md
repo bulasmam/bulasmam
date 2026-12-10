@@ -134,7 +134,16 @@ public:
 
 <br>
 
-## `05 // GITHUB`
+## `05 // FEATURED PROJECTS`
+
+- **[MYTHOS Scanner](https://mythos.ac/en)** — 1-minute player-approved FiveM & RedM PC Check platform with locked evidence reports & Discord alerts.
+- **[Free FiveM Browser Tools](https://mythos.ac/en/tools)** — Zero-upload utilities for staff & server owners ([Online BAM Parser](https://mythos.ac/en/bam-parser), [Online JournalTrace Viewer](https://mythos.ac/en/journal-trace), Backdoor Scanner, Crash Analyzer).
+- **[fivem-server-security-tools](https://github.com/bulasmam/fivem-server-security-tools)** — Zero-dependency FiveM security CLI & checklists (`npx mythos-fivem-tools`).
+- **[redm-pc-check-guide](https://github.com/bulasmam/redm-pc-check-guide)** — RedM roleplay server PC check workflow, ban appeal templates & ticket troubleshooting.
+
+<br>
+
+## `06 // GITHUB`
 
 <div align="center">
 
@@ -156,7 +165,7 @@ public:
 
 </div>
 
-## `06 // CONTRIBUTIONS`
+## `07 // CONTRIBUTIONS`
 
 <div align="center">
 
@@ -172,7 +181,7 @@ public:
 
 <br>
 
-## `07 // CONTACT`
+## `08 // CONTACT`
 
 <div align="center">
 
